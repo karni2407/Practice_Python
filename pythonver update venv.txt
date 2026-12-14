@@ -1,0 +1,2 @@
+py -3.14 -m venv --upgrade virtual
+git config --global core.autocrlf true
