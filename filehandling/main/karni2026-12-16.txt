@@ -1,0 +1,2 @@
+Meal = chicken
+Exercise = push ups
